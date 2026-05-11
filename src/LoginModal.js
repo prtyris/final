@@ -22,10 +22,8 @@ const LoginModal = ({ onClose, onSwitchToSignup, onSwitchToAdminLogin, onLoginSu
   const handleSubmit = (e) => {
     e.preventDefault();
     
-    // Simple validation (you can replace with actual authentication)
     if (formData.email && formData.password) {
       console.log('Login attempted:', formData);
-      // Call the login success callback
       if (onLoginSuccess) {
         onLoginSuccess();
       }

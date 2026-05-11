@@ -1,0 +1,74 @@
+.appointments-page {
+  padding: 30px;
+}
+
+.appointments-content h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.appointments-content > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 16px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.appointment-time {
+  font-weight: 600;
+  color: #3B82F6;
+  min-width: 80px;
+}
+
+.appointment-info {
+  flex: 1;
+}
+
+.appointment-info h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.appointment-info p {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.appointment-status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.appointment-status.confirmed {
+  background: #dbeafe;
+  color: #3B82F6;
+}
+
+.appointment-status.pending {
+  background: #fed7aa;
+  color: #f59e0b;
+}
+
+.appointment-status.completed {
+  background: #d1fae5;
+  color: #10b981;
+}
